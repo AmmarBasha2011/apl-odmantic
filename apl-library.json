@@ -1,0 +1,20 @@
+{
+  "name": "odmantic",
+  "package": "odmantic",
+  "version": "1.0.0",
+  "title": "مكتبة odmantic للغة APL",
+  "description": "مكتبة odmantic للغة APL. كلمات عربية للغة APL تلف حزمة odmantic.",
+  "entry": "odmantic_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "odmantic"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "odmantic"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-odmantic"
+}
